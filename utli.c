@@ -61,8 +61,6 @@ double	compute_disorder(t_stack *a)
 	t_stack *i;
 	t_stack *j;
 
-	if (!a)
-		return (-1);
 	i = a;
 	mistakes = 0;
 	total_pairs = 0;
@@ -78,5 +76,7 @@ double	compute_disorder(t_stack *a)
 		}
 		i = i->next;
 	}
+	if (total_pairs == 0)
+		return (0);
 	return ((double)mistakes / total_pairs);
 }

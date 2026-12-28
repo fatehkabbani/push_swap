@@ -16,13 +16,11 @@ void	op_pa(t_full *c)
 {
 	push(&c->b, &c->a);
 	c->stats.pa++;
-	if (c->bench == 1)
-		write(1, "pa\n", 3);
+	write(1, "pa\n", 3);
 }
 void	op_pb(t_full *c)
 {
 	push(&c->a, &c->b);
 	c->stats.pb++;
-	if (c->bench == 1)
-		write(1, "pb\n", 3);
+	write(1, "pb\n", 3);
 }

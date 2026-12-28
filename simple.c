@@ -16,7 +16,7 @@ int	min_pos(t_stack *s)
 {
 	int		pos;
 	int		i;
-	size_t	min;
+	int	min;
 
 	pos = 0;
 	i = 0;
